@@ -18,9 +18,7 @@ A modern, responsive weather intelligence dashboard built with React.js, providi
 
 ### Data Persistence
 - **localStorage** – Stores user preferences such as:
-- Theme selection (Dark/Light)
 - Temperature unit (°C/°F)
-- Recently searched cities
 
 ### Development Tools
 - **Vite** – Fast frontend build tool and development server
