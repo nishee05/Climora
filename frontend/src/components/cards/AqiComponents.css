@@ -1,0 +1,9 @@
+.Box{
+    background-color:rgb(63, 59, 59) ;
+    width: 100px;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+}

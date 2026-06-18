@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-color: #111;
+  --text-color: #eee;
+  --icon-color: #ffcc00;
+}
+[data-theme='light'] {
+  --bg-color: #f5f5f5;
+  --text-color: #222;
+  --icon-color: #ff6600;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-color);
+  color: var(--text-color); 
+  color: white; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  margin-top: 0;
+}
+
+html {
+  font-size: 15px; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-color);
+  
+}
+
+#root {
+  min-height: 100vh;
+  background: var(--bg-color);
+}

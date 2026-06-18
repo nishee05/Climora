@@ -1,0 +1,132 @@
+/* Main Container */
+.aqi-card-container {
+  background: #1e1e1e;
+  border-radius: 16px;
+  margin-top: 12px;
+  width: 70%;
+  height: 100px;
+  cursor: pointer;
+  padding: 0 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.aqi-card-container:hover {
+  background: #242424;
+}
+
+/* Layout */
+
+.aqi-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.aqi-status {
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+}
+
+.aqi-title {
+  color: #98989d;
+  font-size: 13px;
+  margin: 0 0 4px 0;
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* AQI Circle */
+
+.aqi-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #000;
+}
+
+.aqi-digit {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.aqi-label {
+  margin: 0;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+/* Pollutants */
+
+.aqi-metrics {
+  display: flex;
+  flex: 1;
+  justify-content: space-around;
+  padding-left: 20px;
+}
+
+.aqi-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #252525;
+  border-radius: 12px;
+  padding: 15px;
+  padding-bottom: 5px;
+  min-width: 70px;
+  height: 50px;
+}
+
+.metric-name {
+  color: #98989d;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.metric-value {
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .aqi-card-container {
+    height: auto;
+    padding: 16px;
+  }
+
+  .aqi-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .aqi-metrics {
+    width: 100%;
+    padding-left: 0;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .aqi-pill {
+    min-width: calc(50% - 6px);
+  }
+}

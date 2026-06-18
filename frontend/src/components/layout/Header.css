@@ -1,0 +1,47 @@
+/* Header component styles */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 560px;
+  padding : 0 39px;
+  background: var(--bg-color);
+  color: var(--text-color);
+  border-bottom: 1px solid #333;
+}
+.title-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.app-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+.weather-icon {
+  width: 32px;
+  height: 32px;
+  fill: var(--icon-color);
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.search-input {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #555;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+.search-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.spotlight-bar {
+  width: 100%;
+  max-width: 500px;
+}
